@@ -1,0 +1,377 @@
+{
+  "tours": [
+    {
+      "id": 1,
+      "title": "Giza Pyramids & Sphinx VIP Tour",
+      "duration": "Half Day",
+      "location": "Cairo",
+      "image": "https://images.unsplash.com/photo-1539650116574-8efeb43e2750?q=80&w=2070&auto=format&fit=crop",
+      "description": "Experience the last remaining wonder of the ancient world with exclusive access and a private Egyptologist guide."
+    },
+    {
+      "id": 2,
+      "title": "Luxor West Bank Private Exploration",
+      "duration": "Full Day",
+      "location": "Luxor",
+      "image": "https://images.unsplash.com/photo-1600520611035-84157ad4084d?q=80&w=2069&auto=format&fit=crop",
+      "description": "Discover the Valley of the Kings, Hatshepsut Temple, and Colossi of Memnon away from the crowds."
+    },
+    {
+      "id": 3,
+      "title": "Red Sea Private Yacht Charter",
+      "duration": "Full Day",
+      "location": "Hurghada / Sharm El Sheikh",
+      "image": "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?q=80&w=2070&auto=format&fit=crop",
+      "description": "Sail the crystal clear waters of the Red Sea on a luxury private yacht with snorkeling and gourmet dining."
+    },
+    {
+      "id": 4,
+      "title": "Islamic & Coptic Cairo Heritage Walk",
+      "duration": "Half Day",
+      "location": "Cairo",
+      "image": "https://images.unsplash.com/photo-1553913861-c0fddf2619ee?q=80&w=2070&auto=format&fit=crop",
+      "description": "Wander through the historic streets of Old Cairo, exploring ancient churches, mosques, and the vibrant Khan el-Khalili bazaar."
+    },
+    {
+      "id": 5,
+      "title": "Siwa Oasis & Salt Lakes Retreat",
+      "duration": "2-3 Days",
+      "location": "Siwa",
+      "image": "https://images.unsplash.com/photo-1641128324972-af3212f0f638?q=80&w=2070&auto=format&fit=crop",
+      "description": "Disconnect in the pristine beauty of Siwa. Float in crystal-clear salt lakes, explore the Oracle Temple, and experience authentic desert luxury."
+    },
+    {
+      "id": 6,
+      "title": "Fayoum Magic Lake & Wadi El Rayan",
+      "duration": "Full Day",
+      "location": "Fayoum",
+      "image": "https://images.unsplash.com/photo-1503431128871-16f7b0723a51?q=80&w=2070&auto=format&fit=crop",
+      "description": "A perfect escape from the city. Discover the stunning waterfalls of Wadi El Rayan, the serene Magic Lake, and the ancient Whale Valley."
+    },
+    {
+      "id": 7,
+      "title": "Alexandria Mediterranean Heritage",
+      "duration": "Full Day",
+      "location": "Alexandria",
+      "image": "https://images.unsplash.com/photo-1580554530778-ca36943938b2?q=80&w=2070&auto=format&fit=crop",
+      "description": "Explore the Pearl of the Mediterranean. Visit the modern Library of Alexandria, Qaitbay Citadel, and enjoy fresh seafood by the sea."
+    },
+    {
+      "id": 8,
+      "title": "Dendera Temple of Hathor",
+      "duration": "Half Day",
+      "location": "Qena",
+      "image": "https://images.unsplash.com/photo-1599839619722-39751411ea63?q=80&w=2070&auto=format&fit=crop",
+      "description": "Marvel at one of the best-preserved temple complexes in Egypt, featuring vibrant astronomical ceilings and the magnificent Temple of Hathor."
+    }
+  ],
+  "signature_journeys": [
+    {
+      "id": "pkg-1",
+      "title": "The Ultimate Egypt Luxury Journey",
+      "duration": "11 Days / 10 Nights",
+      "locations": "Cairo, Luxor, Aswan, Hurghada",
+      "price": "From $2,975",
+      "image": "https://images.unsplash.com/photo-1572252009286-268acec5ca0a?q=80&w=2000&auto=format&fit=crop",
+      "overview": "A comprehensive journey combining the ancient wonders of Cairo and the Nile with the relaxing luxury of the Red Sea. Experience Egypt's finest accommodations and private guided experiences.",
+      "itinerary": [
+        {
+          "day": "Day 1",
+          "title": "Welcome to Egypt – Arrive in Hurghada",
+          "activities": [
+            "Arrive at Hurghada International Airport",
+            "Meet & assist by our representative and private transfer to your hotel",
+            "Check-in at Cleopatra Luxury Makadi Bay",
+            "Overnight in Hurghada"
+          ]
+        },
+        {
+          "day": "Day 2-3",
+          "title": "Free Days in Hurghada",
+          "activities": [
+            "Breakfast at the hotel",
+            "Free days at leisure to enjoy the resort facilities or optional activities",
+            "Overnight in Hurghada"
+          ]
+        },
+        {
+          "day": "Day 4",
+          "title": "Transfer to Luxor",
+          "activities": [
+            "Check-out the Hotel at 12 PM and meet our driver",
+            "Transfer to Luxor",
+            "Lunch at a good Restaurant before getting to the hotel",
+            "Check-in the Hotel in Luxor"
+          ]
+        },
+        {
+          "day": "Day 5",
+          "title": "Nile Cruise Embarkation & East Bank",
+          "activities": [
+            "Transfer to the Movenpick Nile Cruise",
+            "Lunch On Board",
+            "Visit Karnak Temple",
+            "Visit Luxor Temple By Night",
+            "Dinner and Overnight On board"
+          ]
+        },
+        {
+          "day": "Day 6",
+          "title": "The Valley of the Kings & Hatshepsut",
+          "activities": [
+            "Visit the Valley of The Kings",
+            "Visit The Colossi of Memnon",
+            "Visit Hatshepsut Temple",
+            "Start sailing on the River Nile to Edfu"
+          ]
+        },
+        {
+          "day": "Day 7",
+          "title": "Edfu & Kom Ombo Temples",
+          "activities": [
+            "Visit Edfu Temple",
+            "Sail to Kom Ombo",
+            "Visit Kom Ombo Temple",
+            "Overnight On Board"
+          ]
+        },
+        {
+          "day": "Day 8-9",
+          "title": "Aswan Sightseeing & Abu Simbel",
+          "activities": [
+            "Visit The High Dam and Unfinished Obelisk",
+            "Visit Philae Temple",
+            "Visit The Nubian Village",
+            "Next day: Early drive to Abu Simbel Temples",
+            "Fly from Aswan to Cairo"
+          ]
+        },
+        {
+          "day": "Day 10",
+          "title": "Saqqara & Khan El Khalili",
+          "activities": [
+            "Visit Saqqara Pyramid and Step Pyramid",
+            "Lunch in a local restaurant",
+            "Visit Khan El Khalili Bazaar"
+          ]
+        },
+        {
+          "day": "Day 11",
+          "title": "Giza Pyramids & Departure",
+          "activities": [
+            "Visit The Pyramids of Giza",
+            "Visit the Great Sphinx & Valley Temple",
+            "Visit the Grand Egyptian Museum (GEM)",
+            "Transfer to the airport for departure"
+          ]
+        }
+      ],
+      "inclusions": [
+        "Meet & assist at all airports",
+        "Private Egyptologist Guide",
+        "All transfers in a modern A/C Private vehicle",
+        "All entrance fees",
+        "Domestic Flights (Aswan to Cairo)",
+        "4 Nights Accommodation In a Nile Cruise (Full Board)",
+        "3 Nights Accommodation in Hurghada (All Inclusive)",
+        "2 Nights Accommodation at Cairo 5* hotel (B&B)",
+        "1 Night Accommodation at Luxor 5* hotel (B&B)"
+      ],
+      "exclusions": [
+        "International flights",
+        "Entry visa to Egypt",
+        "Extra tombs at the Valley of the Kings",
+        "Tipping",
+        "Entrance inside The Great Pyramids ($30)"
+      ],
+      "accommodations": [
+        "Cairo: Hyatt Regency Cairo West",
+        "Hurghada: Cleopatra Makadi Luxury",
+        "Nile Cruise: Movenpick Royal Lilly or Esmeralda Deluxe",
+        "Luxor: Hilton Luxury Luxor"
+      ]
+    },
+    {
+      "id": "pkg-2",
+      "title": "Egypt Discovery: Cairo, Luxor & Alexandria",
+      "duration": "8 Days / 7 Nights",
+      "locations": "Cairo, Fayoum, Luxor, Alexandria",
+      "price": "From $1,250",
+      "image": "https://images.unsplash.com/photo-1539667468225-eebb663053e6?q=80&w=2000&auto=format&fit=crop",
+      "overview": "A fast-paced, culturally rich itinerary exploring the diverse history of Egypt, from the Pyramids and Greco-Roman Alexandria to the natural beauty of Fayoum Oasis and the monumental temples of Luxor.",
+      "itinerary": [
+        {
+          "day": "Day 1",
+          "title": "Welcome to Egypt",
+          "activities": [
+            "Arrive at Cairo International Airport",
+            "Meet & Assist with visa support",
+            "Private transfer to your hotel"
+          ]
+        },
+        {
+          "day": "Day 2",
+          "title": "Coptic & Jewish Cairo & Khan El Khalili",
+          "activities": [
+            "Visit Hanging Church and Coptic Museum",
+            "Visit Ben Ezra Synagogue",
+            "Visit Khan El Khalili Bazaar"
+          ]
+        },
+        {
+          "day": "Day 3",
+          "title": "Giza & The GEM Museum",
+          "activities": [
+            "Visit the Giza Pyramids and Valley Temple",
+            "Visit The Sphinx (Optional VIP Private Entry available)",
+            "Visit The Grand Egyptian Museum (GEM)"
+          ]
+        },
+        {
+          "day": "Day 4",
+          "title": "El Fayoum Oasis",
+          "activities": [
+            "Drive to El Fayoum Oasis",
+            "Sandboarding in the Desert",
+            "Visit Lake Qarun and Wadi El Rayan waterfalls",
+            "Visit Tunis Village"
+          ]
+        },
+        {
+          "day": "Day 5",
+          "title": "Fly to Luxor & East Bank",
+          "activities": [
+            "Fly to Luxor",
+            "Visit Karnak Temple",
+            "Visit Luxor Temple by night",
+            "Transfer to Al Moudira Hotel"
+          ]
+        },
+        {
+          "day": "Day 6",
+          "title": "Luxor West Bank & Fly to Cairo",
+          "activities": [
+            "Visit the Valley of the Kings",
+            "Visit Hatshepsut Temple",
+            "Transfer to Luxor Airport to Fly To Cairo"
+          ]
+        },
+        {
+          "day": "Day 7",
+          "title": "Alexandria Sightseeing",
+          "activities": [
+            "Take the Talgo train to Alexandria",
+            "Visit Qaitbay Citadel and Bibliotheca Alexandrina",
+            "Visit The Montazah Gardens and Corniche",
+            "Drive back to Cairo hotel"
+          ]
+        },
+        {
+          "day": "Day 8",
+          "title": "Departure",
+          "activities": [
+            "Breakfast at the hotel",
+            "Transfer to Cairo Airport to Fly Home"
+          ]
+        }
+      ],
+      "inclusions": [
+        "Private licensed guide throughout",
+        "All entrance fees",
+        "Flights Cairo-Luxor and Luxor-Cairo",
+        "Train Tickets from Cairo to Alexandria with Talgo",
+        "All transfers in air-conditioned private vehicles",
+        "Airport meet & assist"
+      ],
+      "exclusions": [
+        "International flights",
+        "Personal expenses",
+        "Tipping",
+        "Hotels (Booked separately or customized)",
+        "The Entry to The Sphinx Paws ($2000 private opening)"
+      ],
+      "accommodations": [
+        "Customizable based on preference (Hotels not included in base price)",
+        "Recommended: Steigenberger Tahrir (Cairo), Al Moudira (Luxor)"
+      ]
+    },
+    {
+      "id": "pkg-3",
+      "title": "Nile Serenity Cruise",
+      "duration": "5 Days / 4 Nights",
+      "locations": "Aswan to Luxor",
+      "price": "From $1,550",
+      "image": "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?q=80&w=2070&auto=format&fit=crop",
+      "overview": "A magical journey down the Nile River. Sail from Aswan to Luxor on a luxury cruise ship, stopping at ancient temples and experiencing the timeless beauty of the river banks.",
+      "itinerary": [
+        {
+          "day": "Day 1",
+          "title": "Arrival in Aswan",
+          "activities": [
+            "Arrive at Aswan airport",
+            "Transfer to Movenpick Aswan hotel",
+            "Overnight at the hotel"
+          ]
+        },
+        {
+          "day": "Day 2",
+          "title": "Aswan Experience & Cruise Embarkation",
+          "activities": [
+            "Private guided experience of the Philae Temple",
+            "Visit The unfinished Obelisk and High Dam",
+            "Embark on your Nile Cruise",
+            "Evening visit to the Aswan Souq"
+          ]
+        },
+        {
+          "day": "Day 3",
+          "title": "Abu Simbel & Kom Ombo",
+          "activities": [
+            "Early morning drive to Abu Simbel",
+            "Visit Abu Simbel and Queen Nefertari temples",
+            "Scenic sailing along the Nile",
+            "Visit the Kom Ombo Temple",
+            "Galabeya Party onboard"
+          ]
+        },
+        {
+          "day": "Day 4",
+          "title": "Edfu & Luxor Temples",
+          "activities": [
+            "Visit Edfu Temple",
+            "Cross the Esna Lock",
+            "Visit Luxor Temple By Night",
+            "Belly Dancing Show onboard"
+          ]
+        },
+        {
+          "day": "Day 5",
+          "title": "Luxor West Bank & Departure",
+          "activities": [
+            "Guided exploration of the Valley of the Kings",
+            "Visit Habu Temple and Hatshepsut Temple",
+            "Visit Karnak Temple",
+            "Transfer to your hotel in Luxor or Airport"
+          ]
+        }
+      ],
+      "inclusions": [
+        "Meet and assist services at the airport",
+        "Private transfers in air-conditioned vehicles",
+        "3 Nights Full-board accommodation onboard the Nile Cruise",
+        "1 Night Accommodation at Movenpick Aswan Hotel",
+        "Private guided experiences with professional English-speaking guides",
+        "Entrance fees to all sites mentioned"
+      ],
+      "exclusions": [
+        "Optional activities (e.g., Hot Air Balloon)",
+        "Tipping for the Boat Staff, Drivers, Private Guide",
+        "International/Domestic Flights"
+      ],
+      "accommodations": [
+        "Aswan: Movenpick Aswan Hotel Deluxe Full Nile View",
+        "Cruise: Nile Cruise Mariam or Medea (or similar 5-star)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // ===============================================================
+    // Assumed Data Model
+    // ===============================================================
+    //
+    // Collection: packages
+    // Document ID: auto-generated
+    // Fields:
+    //   - title: string
+    //   - tagline: string
+    //   - category: string
+    //   - baseDuration: string
+    //   - basePrice: number
+    //   - image: string
+    //   - locations: string
+    //   - itinerary: list of objects
+    //   - tiers: list of objects
+    //   - addons: list of objects
+    //
+    // ===============================================================
+
+    // Helper Functions
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    function isAdmin() {
+      return isAuthenticated() &&
+        (exists(/databases/$(database)/documents/users/$(request.auth.uid)) &&
+         get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'admin' ||
+         (request.auth.token.email == "adhamgaara7@gmail.com" && request.auth.token.email_verified == true));
+    }
+
+    match /packages/{packageId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    match /tours/{tourId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    match /journeys/{journeyId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    match /contacts/{contactId} {
+      allow create: if true;
+      allow read, update, delete: if isAdmin();
+    }
+
+    match /reservations/{reservationId} {
+      // Anyone can create a reservation (unauthenticated checkout)
+      allow create: if true;
+      // Only admins can read/update/delete reservations
+      allow read, update, delete: if isAdmin();
+    }
+
+    match /users/{userId} {
+      allow read: if isAuthenticated() && request.auth.uid == userId || isAdmin();
+      allow write: if isAdmin();
+    }
+  }
+}

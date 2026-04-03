@@ -1,0 +1,87 @@
+{
+  "entities": {
+    "Package": {
+      "title": "Package",
+      "description": "A modular travel package with base route, tiers, and add-ons.",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string" },
+        "tagline": { "type": "string" },
+        "category": { "type": "string", "enum": ["daytrip", "classic", "grand", "luxury"] },
+        "baseDuration": { "type": "string" },
+        "basePrice": { "type": "number" },
+        "image": { "type": "string" },
+        "locations": { "type": "string" },
+        "itinerary": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "day": { "type": "string" },
+              "title": { "type": "string" },
+              "activities": { "type": "string" }
+            }
+          }
+        },
+        "tiers": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": { "type": "string" },
+              "name": { "type": "string" },
+              "priceModifier": { "type": "number" },
+              "hotels": {
+                "type": "array",
+                "items": { "type": "string" }
+              }
+            }
+          }
+        },
+        "addons": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": { "type": "string" },
+              "name": { "type": "string" },
+              "price": { "type": "number" },
+              "durationModifier": { "type": "number" }
+            }
+          }
+        }
+      },
+      "required": ["title", "basePrice", "category"]
+    },
+    "Reservation": {
+      "title": "Reservation",
+      "description": "A booking request submitted by a user.",
+      "type": "object",
+      "properties": {
+        "firstName": { "type": "string" },
+        "lastName": { "type": "string" },
+        "email": { "type": "string", "format": "email" },
+        "phone": { "type": "string" },
+        "nationality": { "type": "string" },
+        "travelDates": { "type": "string" },
+        "specialRequests": { "type": "string" },
+        "packageDetails": { "type": "object" },
+        "totalPrice": { "type": "number" },
+        "paymentMethod": { "type": "string", "enum": ["card", "crypto", "bank"] },
+        "status": { "type": "string", "enum": ["pending_payment", "paid", "cancelled"] },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["firstName", "lastName", "email", "phone", "totalPrice", "paymentMethod", "status"]
+    }
+  },
+  "firestore": {
+    "packages": {
+      "schema": { "$ref": "#/entities/Package" },
+      "description": "Collection of modular travel packages."
+    },
+    "reservations": {
+      "schema": { "$ref": "#/entities/Reservation" },
+      "description": "Collection of user reservations."
+    }
+  }
+}
